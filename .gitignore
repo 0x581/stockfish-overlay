@@ -1,0 +1,23 @@
+# Build output
+build/
+cpp/build/
+out/
+
+# Local build script
+cpp/build.cmd
+
+# Engine binaries (download separately, e.g. https://stockfishchess.org/download/)
+stockfish*.exe
+*.nnue
+
+# Files the program writes next to the exe
+chess_overlay.ini
+chess_overlay.log
+snapshots/
+snapshot*.bmp
+
+# Local tool / editor files
+CLAUDE.md
+.claude/
+.vs/
+*.user
